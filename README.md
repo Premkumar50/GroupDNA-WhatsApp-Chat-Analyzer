@@ -4,6 +4,9 @@ A Python-based data analysis project that analyzes WhatsApp group chat data to u
 
 This project transforms raw WhatsApp chat text into structured data and generates meaningful insights through Exploratory Data Analysis (EDA), statistical calculations, NumPy-based activity analysis, and rule-based personality classification.
 
+ ## Final GroupDNA Report
+<img width="1833" height="641" alt="Screenshot 2026-09-14 232815" src="" />
+
 ## Project Overview
 
 GroupDNA analyzes a group chat to answer questions such as:
