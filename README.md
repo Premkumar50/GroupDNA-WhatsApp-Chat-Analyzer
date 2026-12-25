@@ -140,40 +140,6 @@ These archetypes are descriptive, rule-based communication labels, not psycholog
 | Karan | The Storyteller |
 | Vikas | The Ghost |
 
-## Project Structure
-
-```text
-GroupDNA-WhatsApp-Chat-Analyzer/
-├── README.md
-├── WhatsApp Chat Analysis .ipynb
-└── hostel_bois.txt
-```
-
-## How to Run the Project
-
-### Option 1: Google Colab
-
-1. Download or open the notebook in Google Colab.
-2. Upload the dataset to Google Drive.
-3. Mount Google Drive.
-4. Update the dataset file path.
-5. Run all notebook cells in sequence.
-
-Example file path:
-
-```python
-file_path = "/content/drive/MyDrive/Colab Notebooks/GroupDNA/hostel_bois.txt"
-```
-
-### Option 2: Local Jupyter Notebook
-
-Install the required packages:
-
-```bash
-pip install numpy notebook
-```
-
-Open the notebook and update the dataset path to your local file location. Skip the Google Colab-specific Drive mounting cells.
 
 ## Project Deliverables
 
